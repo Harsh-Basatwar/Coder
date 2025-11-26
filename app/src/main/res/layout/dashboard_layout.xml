@@ -189,6 +189,25 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/nav_ai_chatbot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AI Coding Assistant"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary" />
+
+        </LinearLayout>
+
+        <LinearLayout
             android:id="@+id/nav_about"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

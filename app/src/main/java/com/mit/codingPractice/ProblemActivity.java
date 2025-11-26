@@ -449,7 +449,7 @@ public class ProblemActivity extends AppCompatActivity {
     }
     
     private String getGeminiHint(String problemTitle) throws Exception {
-        String apiKey = "AIzaSyDnDfNfgmyYhyoLVve8iThB15yXgwI5MjU";
+        String apiKey = "AIzaSyCFnEdxW_37a6j5nfSsELM2xiWRuNZe1Wc";
         String apiUrl = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=" + apiKey;
         
         String problemDesc = getIntent().getStringExtra("description");

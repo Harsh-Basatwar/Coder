@@ -91,6 +91,10 @@ public class DashboardActivity extends AppCompatActivity {
             startActivity(new Intent(this, ProgressActivity.class));
             drawerLayout.closeDrawers();
         });
+        findViewById(R.id.nav_ai_chatbot).setOnClickListener(v -> {
+            startActivity(new Intent(this, AIChatbotActivity.class));
+            drawerLayout.closeDrawers();
+        });
         findViewById(R.id.nav_about).setOnClickListener(v -> {
             startActivity(new Intent(this, AboutUsActivity.class));
             drawerLayout.closeDrawers();

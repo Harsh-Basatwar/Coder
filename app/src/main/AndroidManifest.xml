@@ -45,6 +45,12 @@
             android:name=".AboutUsActivity"
             android:exported="false" />
             
+        <activity
+            android:name=".AIChatbotActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize" />
+            
     </application>
 
 </manifest>
